@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair1",
+  "domain": "human-computer interaction",
+  "paper_a": {
+    "title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "authors": "Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro, Daniel S. Weld",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2006.14779"
+  },
+  "paper_b": {
+    "title": "Explanations Can Reduce Overreliance on AI Systems During Decision-Making",
+    "authors": "Helena Vasconcelos, Matthew Jörke, Madeleine Grunde-McLaughlin, Tobias Gerstenberg, Michael Bernstein, Ranjay Krishna",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2212.06823"
+  },
+  "conflicting_claim": "Providing AI explanations during human-AI decision-making reduces human overreliance on incorrect AI predictions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "User studies across three tasks show that adding explanations does not improve team accuracy over showing predictions alone and instead increases reliance on both correct and incorrect AI recommendations.",
+  "evidence_b": "Study 1 (Figure 7) finds no overreliance reduction in easy or medium maze-solving tasks, but shows that explanations significantly reduce overreliance and improve accuracy in the hard task condition where verification cost is lower than manual solving.",
+  "explanation": "Paper A concludes that explanations exacerbate overreliance, whereas Paper B reconciles this through a cognitive cost-benefit framework: explanations fail on low-difficulty tasks where checking them is not worth the effort, but successfully reduce overreliance when task difficulty is high and explanations are easy to parse."
+}

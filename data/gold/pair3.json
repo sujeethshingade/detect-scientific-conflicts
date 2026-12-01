@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair3",
+  "domain": "evaluating large language models",
+  "paper_a": {
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "authors": "Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao Zhuang, Zi Lin, Zhuohan Li, Dacheng Li, Eric P. Xing, Hao Zhang, Joseph E. Gonzalez, Ion Stoica",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2306.05685"
+  },
+  "paper_b": {
+    "title": "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges",
+    "authors": "Aman Singh Thakur, Kartik Choudhary, Venkat Srinik Ramayapally, Sankaran Vaidyanathan, Dieuwke Hupkes",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/abs/2406.12624"
+  },
+  "conflicting_claim": "Frontier LLMs used as automated judges reliably match human-level agreement and can substitute for human evaluators.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 3 and Table 7 report that GPT-4 achieves over 80% agreement with human crowd judges on MT-Bench and Chatbot Arena, matching human-to-human agreement despite position and verbosity biases.",
+  "evidence_b": "Section 4 and Figures 1–3 evaluate 13 judge models on TriviaQA using chance-corrected metrics (Scott's pi and Cohen's kappa), showing that even top judges (GPT-4 Turbo, Llama-3 70B) trail human alignment and that high percent agreement can still yield 10–20 point scoring discrepancies.",
+  "explanation": "Paper A validates LLM-as-a-judge primarily through pairwise percent agreement on open-ended chat preferences, whereas Paper B shows that percent agreement obscures systematic false positives and biases, and that chance-corrected alignment metrics reveal notable gaps between LLM judges and human evaluators."
+}

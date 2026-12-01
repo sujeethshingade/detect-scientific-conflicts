@@ -1,0 +1,21 @@
+{
+  "pair_id": "pair2",
+  "domain": "multimodal search and information retrieval",
+  "paper_a": {
+    "title": "Vision-Free Retrieval: Rethinking Multimodal Search with Textual Scene Descriptions",
+    "authors": "Ioanna Ntinou, Alexandros Xenos, Yassine Ouali, Adrian Bulat, Georgios Tzimiropoulos",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/abs/2509.19203"
+  },
+  "paper_b": {
+    "title": "Comparison of Text-Based and Image-Based Retrieval in Modern Multimodal Retrieval Augmented Generation Large Language Model Systems",
+    "authors": "Elias Lumer, Alex Cardenas, Matt Melich, Myles Mason, Sara Dieter, Vamse Kumar Subbiah, Pradeep Honaganahalli Basavaraju, Roberto Hernandez",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/abs/2511.16654"
+  },
+  "conflicting_claim": "Converting visual content into text descriptions for text-based retrieval outperforms or matches direct multimodal vision-language embeddings in multimodal search.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Section 1 and retrieval benchmarks on web-collected image-text pairs show that LexiCLIP (dense textual scene descriptions with a text encoder) matches or surpasses dual-tower contrastive vision-language models in zero-shot retrieval and compositionality.",
+  "evidence_b": "Section 3.2 and Table 1 compare LLM-generated visual descriptions (LLM_IMG) against direct unified multimodal embeddings (IMG via Jina Embeddings v4), finding that direct image embeddings achieve higher mAP@5 and nDCG@5 and prevent hallucinations 90% of the time.",
+  "explanation": "Paper A argues that representing images as structured text eliminates the modality gap and improves multimodal search, while Paper B finds that intermediate text summarization introduces information loss and degrades retrieval precision and answer faithfulness compared to native multimodal embeddings."
+}

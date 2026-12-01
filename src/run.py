@@ -53,7 +53,7 @@ def run_single(client: Groq, model: str, strategy: str, paper_data: dict) -> dic
 
 def main() -> None:
     load_dotenv()
-    parser = argparse.ArgumentParser
+    parser = argparse.ArgumentParser()
     parser.add_argument(
         "--model",
         default=os.getenv("GROQ_MODEL"),

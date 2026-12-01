@@ -85,7 +85,7 @@ def main() -> None:
                     download_pdf(aid, pdf_path)
                     time.sleep(1.5)
 
-    print("Done. Abstracts saved to data/abstracts/")
+    print("Done. Abstracts saved to data/abstracts")
 
 
 if __name__ == "__main__":
